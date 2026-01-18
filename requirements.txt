@@ -1,0 +1,34 @@
+# ============================================================
+# PROYECTO YODA - Dependencias
+# ============================================================
+# Este archivo lista las librerías que Python necesita instalar
+# para que el agente YODA funcione.
+#
+# Para instalar, ejecuta: pip install -r requirements.txt
+# ============================================================
+
+# --- Framework Web ---
+# FastAPI: El servidor que recibe peticiones HTTP
+fastapi==0.115.0
+
+# Uvicorn: El motor que corre FastAPI
+uvicorn==0.30.0
+
+# --- Modelos de Lenguaje ---
+# LiteLLM: Permite usar Ollama, OpenAI, Gemini, etc. con una sola interfaz
+litellm==1.51.0
+
+# --- Validación de Datos ---
+# Pydantic: Valida que los datos tengan el formato correcto
+pydantic==2.9.0
+pydantic-settings==2.5.0
+
+# --- Utilidades ---
+# PyYAML: Lee archivos YAML (para los skills)
+pyyaml==6.0.2
+
+# Python-dotenv: Carga variables de entorno desde archivo .env
+python-dotenv==1.0.1
+
+# Httpx: Cliente HTTP async (para llamadas MCP)
+httpx==0.27.0

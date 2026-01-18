@@ -1,0 +1,14 @@
+{
+  "servers": {
+    "filesystem": {
+      "command": "echo",
+      "args": ["filesystem-server"],
+      "env": {}
+    },
+    "fetch": {
+      "command": "echo",
+      "args": ["fetch-server"],
+      "env": {}
+    }
+  }
+}
